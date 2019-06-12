@@ -1,7 +1,7 @@
 ## TS + node 的开发环境
 
 直接配置ts的开发环境还是挺麻烦的，这里我总结了一套开发模板，可以在用的时候可以考虑直接clone这个项目，
-以这个项目为基础模板来开发就行。
+以这个项目为基础模板https://github.com/fish-node/template-node-ts 来开发就行。
 
 ``` bash
 $ tree
